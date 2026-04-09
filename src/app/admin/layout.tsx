@@ -8,13 +8,12 @@ export const metadata: Metadata = {
     capable: true,
     statusBarStyle: "black-translucent",
     title: "Made by Me",
-    startupImage: ["/icons/apple-touch-icon.png"],
+    startupImage: ["/made_by_me_favicon.png"],
   },
   icons: {
-    apple: "/icons/apple-touch-icon.png",
+    apple: "/made_by_me_favicon.png",
     icon: [
-      { url: "/icons/icon-192x192.png", sizes: "192x192", type: "image/png" },
-      { url: "/icons/icon-512x512.png", sizes: "512x512", type: "image/png" },
+      { url: "/made_by_me_favicon.png", type: "image/png" },
     ],
   },
 };

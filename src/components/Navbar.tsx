@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
 
 export default function Navbar() {
@@ -22,15 +23,17 @@ export default function Navbar() {
       }`}
     >
       <div className="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
-        <Link
-          href="/"
-          className={`font-serif text-xl font-bold tracking-wide transition-colors ${
-            scrolled
-              ? "text-[#1c1917] hover:text-[#c4622d]"
-              : "text-white hover:text-[#c4622d]"
-          }`}
-        >
-          Made by Me
+        <Link href="/" className="flex items-center">
+          <Image
+            src="/made_by_me_logo_transparent.png"
+            alt="Made by Me"
+            width={120}
+            height={48}
+            className={`h-10 w-auto object-contain transition-all duration-300 ${
+              scrolled ? "brightness-0" : "brightness-0 invert"
+            }`}
+            priority
+          />
         </Link>
 
         {/* Desktop nav */}

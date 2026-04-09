@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     type: "website",
   },
   icons: {
-    icon: "/icons/icon-192x192.png",
-    apple: "/icons/apple-touch-icon.png",
+    icon: "/made_by_me_favicon.png",
+    apple: "/made_by_me_favicon.png",
   },
 };
 
